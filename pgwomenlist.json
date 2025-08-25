@@ -1,0 +1,48 @@
+[
+  {
+    "name": "APM Hostel",
+    "image": "apm.webp",
+    "price": "₹ 8000-9000/month",
+    "distance": "near SASTRA around 0.1km",
+    "rating": 4.5,
+    "detailsLink": "#",
+    "gender":"women"
+
+  },
+  {
+    "name": "Achi Hostel",
+    "image": "pglo.png",
+    "price": "₹ 8000-9000/month",
+    "distance": "near SASTRA around 0.3km",
+    "rating": 4.5,
+    "detailsLink": "#",
+    "gender":"women"
+  },
+  {
+    "name": "sri devi Hostel",
+    "image": "pglo.png",
+    "price": "₹ 8000-9000/month",
+    "distance": "near SASTRA around 0.1km",
+    "rating": 4.5,
+    "detailsLink": "#",
+    "gender":"women"
+  },
+  {
+    "name": "mahalaskmi Hostel",
+    "image": "pglo.png",
+    "price": "₹ 8000-9000/month",
+    "distance": "near SASTRA around 1km",
+    "rating": 4.5,
+    "detailsLink": "#",
+    "gender":"women"
+  },
+  {
+    "name": "apm2 Hostel",
+    "image": "pglo.png",
+    "price": "₹ 8000-9000/month",
+    "distance": "near SASTRA around 1km",
+    "rating": 4.5,
+    "detailsLink": "#",
+    "gender":"women"
+  }
+]

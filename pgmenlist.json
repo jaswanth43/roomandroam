@@ -1,0 +1,47 @@
+[
+  {
+    "name": "SNS Hostel",
+    "image": "pglo.png",
+    "price": "₹ 8000-9000/month",
+    "distance": "near SASTRA around 0.5km",
+    "rating": 4.5,
+    "detailsLink": "#",
+    "gender":"men"
+  },
+  {
+    "name": "Raju Mansion Hostel",
+    "image": "pglo.png",
+    "price": "₹ 8000-9000/month",
+    "distance": "near SASTRA around 0.7km",
+    "rating": 4.5,
+    "detailsLink": "#",
+      "gender":"men"
+  },
+  {
+    "name": "ganesh Hostel",
+    "image": "pglo.png",
+    "price": "₹ 8000-9000/month",
+    "distance": "near SASTRA around 1km",
+    "rating": 4.5,
+    "detailsLink": "#",
+      "gender":"men"
+  },
+  {
+    "name": "Hive Hostel",
+    "image": "hive.webp",
+    "price": "₹ 8000-9000/month",
+    "distance": "near SASTRA around 1km",
+    "rating": 4.5,
+    "detailsLink": "#",
+      "gender":"men"
+  },
+  {
+    "name": "rooms Hostel",
+    "image": "pglo.png",
+    "price": "₹ 8000-9000/month",
+    "distance": "near SASTRA around 1km",
+    "rating": 4.5,
+    "detailsLink": "#",
+      "gender":"men"
+  }
+]
